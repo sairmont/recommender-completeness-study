@@ -1,0 +1,56 @@
+# ===== Данные MovieLens (не загружать в репозиторий: ~900 МБ, распространяются GroupLens) =====
+ml-32m/
+ml-32m.zip
+ml-*/
+ml-*.zip
+ratings.csv
+movies.csv
+tags.csv
+links.csv
+checksums.txt
+*.zip
+*.tar.gz
+
+# ===== Промежуточные и временные данные эксперимента =====
+# prep.npz (подготовленные массивы) и GB.npy (матрица сходства, ~400 МБ) создаются скриптами
+prep.npz
+GB.npy
+*.npy
+*.npz
+res_full_rep*.csv
+res_visible_rep*.csv
+res_rep*.csv
+stats.json
+extra.json
+# синтетические данные для проверки кода
+syn*.csv
+
+# Итоговые файлы статьи (results.csv, results_visible.csv, table*.csv, trend_tests.csv, fig*.png)
+# НЕ игнорируются: они небольшие и нужны для воспроизведения таблиц и рисунков.
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# ===== Виртуальные окружения =====
+.venv/
+venv/
+env/
+.env
+
+# ===== Системные и редакторские файлы =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# ===== Временные файлы Office (если рукопись лежит рядом) =====
+~$*
+*.tmp
